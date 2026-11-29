@@ -53,7 +53,7 @@ static const auto fast_io = []() {
 
 class Solution {
 public:
-    bool canAliceWin(int n) {
+    int maximumSaleItems(vector<vector<int>>& items, int budget) {
         
     }
 };
