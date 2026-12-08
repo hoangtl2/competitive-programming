@@ -53,7 +53,7 @@ static const auto fast_io = []() {
 
 class Solution {
 public:
-    int minimumBuckets(string hamsters) {
+    int minimumAverageDifference(vector<int>& nums) {
         
     }
 };
