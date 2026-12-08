@@ -50,10 +50,10 @@ static const auto fast_io = []() {
 #define el '\n'
 #define all(x) (x).begin(), (x).end()
 #define sz(x) (int)(x).size()
+#define pb push_back
 
 class Solution {
 public:
-    int minimumAverageDifference(vector<int>& nums) {
-        
+    bool canPlaceFlowers(vector<int>& flowerbed, int n) {
     }
 };
