@@ -23,6 +23,29 @@ static const auto fast_io = []() {
 class Solution {
 public:
     bool canPlaceFlowers(vector<int>& flowerbed, int n) {
-        
+        int t = flowerbed.size();
+        if(n==0) return true;
+        if(t == 1 )
+        {
+            if(flowerbed[0] == 1) return false;
+            else return true;
+        }
+        int count =  0;
+        if(flowerbed[0]==0 && flowerbed[1] ==0){
+            count ++;
+            flowerbed[0]=1;
+        }
+        if(flowerbed[t-1]==0 && flowerbed[t-2] == 0 ){
+            count++;
+            flowerbed[t-1]=1;
+        }
+        for(int i = 1;i<t-1;i++){
+            if(flowerbed[i] == 0 && flowerbed[i+1] == 0 && flowerbed[i-1] == 0) {
+                flowerbed[i]=1;
+                count++;
+            }
+        }
+        if(count >= n) return true;
+        return false;
     }
 };
