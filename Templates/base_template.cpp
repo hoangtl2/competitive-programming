@@ -54,6 +54,7 @@ static const auto fast_io = []() {
 
 class Solution {
 public:
-    bool canPlaceFlowers(vector<int>& flowerbed, int n) {
+        vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
+            
     }
 };
