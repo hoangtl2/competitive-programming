@@ -54,7 +54,7 @@ static const auto fast_io = []() {
 
 class Solution {
 public:
-        vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
+    long long maxProduct(vector<int>& nums) {
             
     }
 };
